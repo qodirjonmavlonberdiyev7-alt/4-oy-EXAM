@@ -1,0 +1,44 @@
+[
+    {
+        "id": "a5638052-81f3-4239-98b0-6397c35e5a89",
+        "username": "qod1rjon_005",
+        "email": "qodirjon123@gmail.com",
+        "password": "$2b$12$TG.hRs4a.5/biEGpP7P.lOGGxOsOWALjgEfknOZvmnI9jv15CTmNu"
+    },
+    {
+        "id": "f882e463-eed7-489d-a227-685ee0c3ebcf",
+        "username": "Azamat",
+        "email": "azamat123@gmail.com",
+        "password": "$2b$12$ya4TWTB5pzFGGljIzEXXjumDENWiVrep.pH2gJmXNhrzXtgTev53."
+    },
+    {
+        "id": "c6ae9a7b-bc9a-41cf-a1ad-313a424f28b8",
+        "username": "Behruz",
+        "email": "behruz123@gmail.com",
+        "password": "$2b$12$RmTItobG05Wng8IFoGVwfeINJDZLaU.M.Tspk9Q5PJ2ILVn9Xz3xu"
+    },
+    {
+        "id": "38df201f-0a74-466e-81bd-a4d0bbc31378",
+        "username": "Qudratbek",
+        "email": "qudratbek123@gmail.com",
+        "password": "$2b$12$sGavgOIYqbUQ.140P7S54u0KENnz9ReDol9dAxtTDTjpE82zVMkPm"
+    },
+    {
+        "id": "337c60a8-b31b-44a1-a10e-d05f215de219",
+        "username": "Nodir",
+        "email": "nodir123@gmail.com",
+        "password": "$2b$12$2f21oZllBFRBRI/XEB6Yru5oFzDjyiwEMFDdl3iuJifwSPOqfx8Am"
+    },
+    {
+        "id": "a5239d77-ab9e-428e-a71b-0f657699c638",
+        "username": "ali",
+        "email": "ali123@gmail.com",
+        "password": "$2b$12$N8XB31TLXlOKlTmn2Z1nTOm5zy.2.WgMU.2nFpziFF8zsb27M1D9S"
+    },
+    {
+        "id": "a0cf92a4-c47a-4d1d-bbe0-b57c498c77c3",
+        "username": "Aali",
+        "email": "Aali123@gmail.com",
+        "password": "$2b$12$aDEPsjaFIm9aWEaGJXmXUOXxKLvHX9UQg2mcGlecM/3/oEBgr/4FO"
+    }
+]
